@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "titulo": "Central do Brasil",
+    "ano": 1998,
+    "diretor": "Walter Salles",
+    "generos": [
+      "Drama"
+    ],
+    "sinopse": "Uma ex-professora que escreve cartas na estação acompanha um menino pelo interior do Brasil em busca do pai."
+  },
+  {
+    "id": 2,
+    "titulo": "Cidade de Deus",
+    "ano": 2002,
+    "diretor": "Fernando Meirelles e Kátia Lund",
+    "generos": [
+      "Drama",
+      "Crime"
+    ],
+    "sinopse": "Buscapé encontra na fotografia uma forma de contar a história da comunidade onde cresceu."
+  },
+  {
+    "id": 3,
+    "titulo": "O Auto da Compadecida",
+    "ano": 2000,
+    "diretor": "Guel Arraes",
+    "generos": [
+      "Comédia",
+      "Aventura"
+    ],
+    "sinopse": "João Grilo e Chicó improvisam planos para sobreviver no sertão e acabam diante de um julgamento inesperado."
+  },
+  {
+    "id": 4,
+    "titulo": "Que Horas Ela Volta?",
+    "ano": 2015,
+    "diretor": "Anna Muylaert",
+    "generos": [
+      "Drama"
+    ],
+    "sinopse": "A chegada da filha de Val à casa onde ela trabalha põe em discussão as regras que organizam a convivência."
+  },
+  {
+    "id": 5,
+    "titulo": "Bacurau",
+    "ano": 2019,
+    "diretor": "Kleber Mendonça Filho e Juliano Dornelles",
+    "generos": [
+      "Suspense",
+      "Ficção científica"
+    ],
+    "sinopse": "Após uma perda, moradores de uma comunidade do sertão descobrem que seu povoado sumiu do mapa."
+  },
+  {
+    "id": 6,
+    "titulo": "O Som ao Redor",
+    "ano": 2012,
+    "diretor": "Kleber Mendonça Filho",
+    "generos": [
+      "Drama",
+      "Suspense"
+    ],
+    "sinopse": "Uma equipe de segurança privada altera a rotina de uma rua no Recife e traz antigos conflitos à tona."
+  },
+  {
+    "id": 7,
+    "titulo": "O Menino e o Mundo",
+    "ano": 2013,
+    "diretor": "Alê Abreu",
+    "generos": [
+      "Animação",
+      "Aventura"
+    ],
+    "sinopse": "Um menino sai de casa à procura do pai e encontra um mundo de cores, máquinas e contrastes."
+  },
+  {
+    "id": 8,
+    "titulo": "Hoje Eu Quero Voltar Sozinho",
+    "ano": 2014,
+    "diretor": "Daniel Ribeiro",
+    "generos": [
+      "Drama",
+      "Romance"
+    ],
+    "sinopse": "Leonardo procura mais independência e passa a descobrir novos sentimentos com a chegada de um colega."
+  },
+  {
+    "id": 9,
+    "titulo": "Minha Mãe É uma Peça",
+    "ano": 2013,
+    "diretor": "André Pellenz",
+    "generos": [
+      "Comédia"
+    ],
+    "sinopse": "Dona Hermínia decide passar um tempo longe de casa e revive histórias da relação com seus filhos."
+  },
+  {
+    "id": 10,
+    "titulo": "Ainda Estou Aqui",
+    "ano": 2024,
+    "diretor": "Walter Salles",
+    "generos": [
+      "Drama",
+      "História"
+    ],
+    "sinopse": "Eunice Paiva tenta reconstruir a vida da família depois que seu marido é levado durante a ditadura."
+  },
+  {
+    "id": 11,
+    "titulo": "Marte Um",
+    "ano": 2022,
+    "diretor": "Gabriel Martins",
+    "generos": [
+      "Drama"
+    ],
+    "sinopse": "Uma família de Contagem tenta conciliar seus sonhos com mudanças no trabalho, nos afetos e na vida cotidiana."
+  },
+  {
+    "id": 12,
+    "titulo": "Narradores de Javé",
+    "ano": 2003,
+    "diretor": "Eliane Caffé",
+    "generos": [
+      "Drama",
+      "Comédia"
+    ],
+    "sinopse": "Moradores de um povoado ameaçado por uma barragem tentam registrar histórias que poderiam salvar o lugar."
+  }
+]

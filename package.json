@@ -1,0 +1,8 @@
+{
+  "name": "recuperacao-vue",
+  "private": true,
+  "type": "module",
+  "workspaces": ["agenda-estudos", "sabor-digital", "cine-brasil", "portal-cursos", "meu-bolso", "quiz-vue"],
+  "scripts": { "build": "npm run build --workspaces" },
+  "engines": { "node": ">=24" }
+}
